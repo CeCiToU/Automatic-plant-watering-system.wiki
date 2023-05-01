@@ -1,11 +1,11 @@
 ## Build with
-//TO DO
+// TO DO
 
 ### Components
 ![](https://cdn.discordapp.com/attachments/908315949294301184/1102503790344671272/image.png)
 
 ## Database hostet by
-//TO DO
+// TO DO
 
 ## Contributors
 + **Daniela Kremenska** - // TO DO
