@@ -2,4 +2,4 @@
 // screenshot
 
 ## Relationships
-// description
+// description (if there is none delete Relationships)
