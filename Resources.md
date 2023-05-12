@@ -1,5 +1,6 @@
 ## Build with
 
+The site was created with HTML inside the Arduino.
 
 ### Components
 ![](https://cdn.discordapp.com/attachments/908315949294301184/1102503790344671272/image.png)
