@@ -1,4 +1,4 @@
-## Build with
+## Built with
 + Arduino IDE
 + Thinkercad
 + 3D printer (da Vinci 1.0 A 3D Printer)
