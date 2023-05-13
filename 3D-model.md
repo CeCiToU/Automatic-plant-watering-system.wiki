@@ -6,6 +6,9 @@
 
 # Photos
 
+## Assembled
+![](https://cdn.discordapp.com/attachments/908315949294301184/1106876387475869797/IMG_20230512_094214.jpg)
+
 ## Front side of the system
 ![](https://cdn.discordapp.com/attachments/908315949294301184/1106871621370793994/IMG_20230513_120638.jpg)
 
