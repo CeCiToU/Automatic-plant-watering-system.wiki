@@ -4,7 +4,7 @@
 # 3D model
 ## [Arduino basket and container](https://github.com/CeCiToU/Automatic-plant-watering-system/wiki/3D-model#arduino-basket-and-container)
 
-[3D model](https://skfb.ly/oHoIM)
+[3D model](https://github.com/CeCiToU/Automatic-plant-watering-system/blob/main/all_parts.stl)
 
 ## [Photos](https://github.com/CeCiToU/Automatic-plant-watering-system/wiki/3D-model#photos)
 [Assembled](https://github.com/CeCiToU/Automatic-plant-watering-system/wiki/3D-model#assembled)
