@@ -28,3 +28,27 @@
 [Arduino basket and container](https://github.com/CeCiToU/Automatic-plant-watering-system/wiki/3D-model#arduino-basket-and-container-1)
 
 [Container inside (empty)](https://github.com/CeCiToU/Automatic-plant-watering-system/wiki/3D-model#container-inside-empty)
+
+# Site
+
+[Screenshot of the site (mobile version)](https://github.com/CeCiToU/Automatic-plant-watering-system/wiki/Site#screenshot-of-the-site-mobile-version)
+
+[Screenshot of the site (desktop version)](https://github.com/CeCiToU/Automatic-plant-watering-system/wiki/Site#screenshot-of-the-site-des%D0%BAtop-version)
+
+# Circuit
+
+[Schematic view](https://github.com/CeCiToU/Automatic-plant-watering-system/wiki/Circuit#schematic-view)
+
+[Circuit view](https://github.com/CeCiToU/Automatic-plant-watering-system/wiki/Circuit#circuit-view)
+
+# How to use
+
+[Guide for use](https://github.com/CeCiToU/Automatic-plant-watering-system/wiki/How-to-use#guide-for-use)
+
+# Resources
+
+## [Built with](https://github.com/CeCiToU/Automatic-plant-watering-system/wiki/Resources#built-with)
+
+[Components](https://github.com/CeCiToU/Automatic-plant-watering-system/wiki/Resources#components)
+
+## [Contributors](https://github.com/CeCiToU/Automatic-plant-watering-system/wiki/Resources#contributors)
