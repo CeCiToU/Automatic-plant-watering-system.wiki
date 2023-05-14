@@ -1,6 +1,6 @@
 # Arduino basket and container
 
-[3D model](https://skfb.ly/oHoIM)
+[3D model](https://github.com/CeCiToU/Automatic-plant-watering-system/blob/main/all_parts.stl)
 
 # Photos
 
