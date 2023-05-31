@@ -6,7 +6,7 @@
 
 
 ### Components
-![](https://cdn.discordapp.com/attachments/908315949294301184/1102503790344671272/image.png)
+![](https://cdn.discordapp.com/attachments/908315949294301184/1113575501680873493/image.png)
 
 ## Contributors
 + **Daniela Kremenska** - 3D modelling.
