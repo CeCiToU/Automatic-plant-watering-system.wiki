@@ -1,5 +1,5 @@
 ## Schematic View
-![](https://cdn.discordapp.com/attachments/908315949294301184/1113575281421193307/image.png)
+![](https://cdn.discordapp.com/attachments/1129143488173330503/1262723641523703881/image-15.png?ex=6697a288&is=66965108&hm=353ed39905dbf1b64b1b28d54dd268402ed4f354d61f177965d7201d80b147bd&)
 
 ## Circuit View
-![](https://cdn.discordapp.com/attachments/908315949294301184/1113574714623930398/image.png)
+![](https://cdn.discordapp.com/attachments/1129143488173330503/1262723641909710930/image-23.png?ex=6697a288&is=66965108&hm=3c90174b88ec9d2f831d4ef47e2fa487de8cf12c473b1a822d5ac8df06ad50f2&)
